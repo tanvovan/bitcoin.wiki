@@ -1,1 +1,3 @@
 P2PC
+Address = Compressed public key -> encode Bech32, Bech32m
+scriptPubkey = Decode address
