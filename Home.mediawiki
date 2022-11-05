@@ -1,1 +1,5 @@
-P2PC
+BIP: 387
+- Title: Signature 32 bytes
+- Author: Tan Vo Van <vvtan.vn81@gmail.com>
+- Status: Draft
+- Created: 2020-01-19
